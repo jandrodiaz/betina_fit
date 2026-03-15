@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Betina Fit">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#faf8f5">
+<link rel="apple-touch-icon" href="data:image/png;base64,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"><title>Plan Fitness Betina</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #faf8f5; --bg2: #f2efe9; --bg3: #e8e4dc;
+    --border: rgba(0,0,0,0.08); --border2: rgba(0,0,0,0.14);
+    --text: #1a1814; --muted: #7a7468; --muted2: #aca89e;
+    --bike: #c4713a; --bike-bg: rgba(196,113,58,0.1);
+    --gym: #6b5e9e; --gym-bg: rgba(107,94,158,0.1);
+    --gym2: #b05070; --gym2-bg: rgba(176,80,112,0.1);
+    --rest: #4a8c6e; --rest-bg: rgba(74,140,110,0.08);
+    --accent: #c4713a; --r: 16px;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bot: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #18160f; --bg2: #201e16; --bg3: #2a2820;
+      --border: rgba(255,255,255,0.08); --border2: rgba(255,255,255,0.14);
+      --text: #f0ece4; --muted: #9a9488; --muted2: #6a6460;
+      --bike: #e08a50; --bike-bg: rgba(224,138,80,0.12);
+      --gym: #9b8ec8; --gym-bg: rgba(155,142,200,0.12);
+      --gym2: #d07090; --gym2-bg: rgba(208,112,144,0.12);
+      --rest: #68b090; --rest-bg: rgba(104,176,144,0.1);
+      --accent: #e08a50;
+    }
+  }
+  html { height: 100%; height: -webkit-fill-available; }
+  body { min-height: 100vh; min-height: -webkit-fill-available; background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; overflow: hidden; margin: 0; padding: 0; -webkit-text-size-adjust: 100%; }
+  #app { position: fixed; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; overflow: hidden; }
+  .header { padding: calc(var(--safe-top) + 20px) 20px 16px; background: var(--bg); border-bottom: 1px solid var(--border); flex-shrink: 0; }
+  .header-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 16px; }
+  .app-title { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 400; line-height: 1.2; }
+  .app-title span { color: var(--accent); font-style: italic; }
+  .week-badge { font-size: 11px; color: var(--accent); background: var(--bike-bg); padding: 5px 12px; border-radius: 20px; border: 1px solid rgba(196,113,58,0.2); margin-top: 4px; white-space: nowrap; }
+  .week-scroll { display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; }
+  .week-scroll::-webkit-scrollbar { display: none; }
+  .week-btn { flex-shrink: 0; min-width: 54px; height: 36px; border-radius: 20px; border: 1px solid var(--border2); background: transparent; color: var(--muted); font-family: 'DM Sans', sans-serif; font-size: 12px; cursor: pointer; padding: 0 12px; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all .2s; white-space: nowrap; }
+  .week-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 500; }
+  .week-btn.descarga.active { background: var(--rest); border-color: var(--rest); }
+  .week-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); display: none; }
+  .week-btn.done .week-dot { display: block; }
+  .week-btn.done.active .week-dot { background: rgba(255,255,255,0.6); }
+  .progress-wrap { padding: 12px 20px 0; flex-shrink: 0; }
+  .progress-track { height: 3px; background: var(--bg3); border-radius: 3px; overflow: hidden; }
+  .progress-fill { height: 100%; background: var(--accent); border-radius: 3px; transition: width .4s ease; }
+  .progress-meta { display: flex; justify-content: space-between; margin-top: 6px; font-size: 11px; color: var(--muted2); }
+  .content { flex: 1; overflow-y: auto; padding: 16px 16px calc(var(--safe-bot) + 16px); scrollbar-width: none; }
+  .content::-webkit-scrollbar { display: none; }
+  .fase-tag { display: inline-flex; align-items: center; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; padding: 5px 12px; border-radius: 20px; margin-bottom: 16px; font-weight: 500; }
+  .fase-base { background: var(--bike-bg); color: var(--bike); }
+  .fase-descarga { background: var(--rest-bg); color: var(--rest); }
+  .fase-progresion { background: var(--gym-bg); color: var(--gym); }
+  .fase-eval { background: var(--bg3); color: var(--muted); }
+  .day-card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r); margin-bottom: 10px; overflow: hidden; transition: border-color .2s, box-shadow .2s; }
+  .day-card.expanded { border-color: var(--border2); box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .day-card.tipo-gym2 { border-left: 3px solid var(--gym2); }
+  .day-header { display: flex; align-items: center; gap: 12px; padding: 14px 16px; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+  .day-icon { width: 38px; height: 38px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .icon-bike { background: var(--bike-bg); } .icon-gym { background: var(--gym-bg); } .icon-gym2 { background: var(--gym2-bg); } .icon-rest { background: var(--rest-bg); }
+  .day-info { flex: 1; min-width: 0; }
+  .day-title { font-size: 14px; font-weight: 500; line-height: 1.3; }
+  .day-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .day-arrow { width: 18px; height: 18px; color: var(--muted2); flex-shrink: 0; transition: transform .25s; }
+  .day-card.expanded .day-arrow { transform: rotate(180deg); }
+  .day-body { max-height: 0; overflow: hidden; transition: max-height .4s ease; }
+  .day-body-inner { padding: 0 16px 14px; border-top: 1px solid var(--border); }
+  .section-label { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted2); padding: 10px 0 4px; font-weight: 500; }
+  .ejercicio { border-bottom: 1px solid var(--border); }
+  .ejercicio:last-of-type { border-bottom: none; }
+  .ej-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0 6px; gap: 8px; }
+  .ej-left { display: flex; align-items: center; gap: 7px; flex: 1; min-width: 0; }
+  .ej-name { font-size: 13px; line-height: 1.3; }
+  .ej-info-btn { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--border2); background: transparent; color: var(--muted2); font-size: 10px; font-weight: 500; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all .15s; -webkit-tap-highlight-color: transparent; line-height: 1; }
+  .ej-info-btn.open { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .ej-series { font-size: 12px; font-weight: 500; text-align: right; white-space: nowrap; flex-shrink: 0; }
+  .c-bike { color: var(--bike); } .c-gym { color: var(--gym); } .c-gym2 { color: var(--gym2); } .c-rest { color: var(--rest); }
+  .ej-desc { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+  .ej-desc-inner { padding: 2px 0 10px 27px; font-size: 12px; color: var(--muted); line-height: 1.65; border-left: 2px solid var(--border2); margin-left: 9px; padding-left: 12px; }
+  .ej-desc-inner strong { color: var(--text); font-weight: 500; display: block; margin-top: 4px; }
+  .nota { margin-top: 10px; padding: 10px 12px; background: var(--bg); border-radius: 10px; font-size: 12px; color: var(--muted); line-height: 1.6; border: 1px solid var(--border); }
+  .done-wrap { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; }
+  .done-label { font-size: 12px; color: var(--muted2); }
+  .done-btn { display: flex; align-items: center; gap: 6px; background: var(--bg); border: 1px solid var(--border2); border-radius: 20px; padding: 7px 16px; color: var(--muted); font-size: 12px; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: all .2s; -webkit-tap-highlight-color: transparent; }
+  .done-btn:active { transform: scale(.96); }
+  .done-btn.ck-bike { background: var(--bike-bg); border-color: var(--bike); color: var(--bike); }
+  .done-btn.ck-gym  { background: var(--gym-bg); border-color: var(--gym); color: var(--gym); }
+  .done-btn.ck-gym2 { background: var(--gym2-bg); border-color: var(--gym2); color: var(--gym2); }
+  .done-btn.ck-rest { background: var(--rest-bg); border-color: var(--rest); color: var(--rest); }
+  .week-complete { text-align: center; padding: 40px 16px; display: none; }
+  .week-complete.show { display: block; }
+  .complete-icon { font-size: 52px; margin-bottom: 14px; }
+  .complete-title { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 8px; }
+  .complete-sub { font-size: 14px; color: var(--muted); line-height: 1.7; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+  .day-card { animation: fadeUp .3s ease both; }
+  .day-card:nth-child(2) { animation-delay: .06s; }
+  .day-card:nth-child(3) { animation-delay: .12s; }
+  .day-card:nth-child(4) { animation-delay: .18s; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="header">
+    <div class="header-top">
+      <div class="app-title">Plan Fitness<br><span>Betina</span></div>
+      <span class="week-badge" id="week-badge">Semana 1 · 8</span>
+    </div>
+    <div class="week-scroll" id="week-scroll"></div>
+  </div>
+  <div class="progress-wrap">
+    <div class="progress-track"><div class="progress-fill" id="prog-fill" style="width:12.5%"></div></div>
+    <div class="progress-meta">
+      <span>Inicio: 16 mar 2026</span>
+      <span id="prog-pct">12.5%</span>
+    </div>
+  </div>
+  <div class="content" id="content"></div>
+</div>
+<script>
+const STORAGE_KEY = 'plan_betina_v3';
+
+const DESC = {
+  'Puente de glúteo con banda': 'Tumbada boca arriba, rodillas dobladas y pies en el suelo con la banda en los muslos. Sube la cadera empujando con los talones hasta que el cuerpo forme una línea recta. Aprieta el glúteo arriba y baja despacio.<strong>Clave: empuja las rodillas hacia fuera contra la banda durante todo el movimiento.</strong>',
+  'Puente de glúteo en suelo': 'Tumbada boca arriba, rodillas dobladas y pies en el suelo. Sube la cadera empujando con los talones hasta que el cuerpo forme una línea recta. Aprieta el glúteo en la parte alta.<strong>Clave: no arquees la zona lumbar al subir.</strong>',
+  'Hip thrust con banda en suelo': 'Igual que el puente de glúteo pero con la banda en los muslos para mayor activación. Sube la cadera con fuerza y mantén 1 segundo arriba.<strong>Clave: empuja las rodillas hacia fuera en todo momento.</strong>',
+  'Abducción tumbada con banda': 'Tumbada de lado con la banda en los muslos. Sube la pierna de arriba separándola lo más que puedas. Baja controlando sin dejar caer.<strong>Clave: no rotar la cadera hacia atrás al subir la pierna.</strong>',
+  'Abducción con banda tumbada': 'Tumbada de lado con la banda en los muslos. Sube la pierna de arriba separándola lo más que puedas. Baja controlando sin dejar caer.<strong>Clave: no rotar la cadera hacia atrás al subir la pierna.</strong>',
+  'Abducción tumbada con banda fuerte': 'Igual que la abducción tumbada pero con banda de mayor resistencia.<strong>Clave: el movimiento debe ser controlado, no un rebote.</strong>',
+  'Clamshell con banda': 'Tumbada de lado, rodillas dobladas y banda en los muslos. Sin mover los pies, abre la rodilla de arriba como una almeja. Cierra despacio.<strong>Clave: mantén la cadera fija, no dejes que se vuelque hacia atrás.</strong>',
+  'Clamshell con banda fuerte': 'Igual que el clamshell pero con banda de mayor resistencia. Controla especialmente la bajada.<strong>Trabaja el glúteo medio, clave para caderas y estabilidad.</strong>',
+  'Patada de glúteo a cuadrupedia': 'A cuatro patas. Sin mover la cadera, lleva un talón hacia el techo manteniendo la rodilla a 90°. Aprieta el glúteo arriba y baja controlando.<strong>Clave: el movimiento es de la cadera, no de la espalda lumbar.</strong>',
+  'Sentadilla sumo con mancuerna': 'Pies más separados que los hombros con las puntas hacia fuera. Sujeta una mancuerna vertical entre las piernas. Baja hasta que los muslos queden paralelos al suelo. Sube empujando con los talones.<strong>Clave: las rodillas siguen siempre la dirección de las puntas de los pies.</strong>',
+  'Peso muerto rumano mancuernas': 'De pie con una mancuerna en cada mano delante de los muslos. Rodillas ligeramente flexionadas y espalda recta. Inclina el torso hacia delante deslizando las mancuernas por las piernas hasta notar el estiramiento en los femorales (parte trasera del muslo). Vuelve arriba apretando el glúteo. No es una sentadilla: las rodillas apenas se doblan, todo el movimiento es de cadera hacia atrás.<strong>Ideal para glúteo y femoral posterior. Imagen mental: empuja la cadera hacia la pared de atrás.</strong>',
+  'Peso muerto rumano': 'De pie con una mancuerna en cada mano delante de los muslos. Rodillas ligeramente flexionadas y espalda recta. Inclina el torso hacia delante deslizando las mancuernas por las piernas hasta notar el estiramiento en los femorales. Vuelve arriba apretando el glúteo.<strong>No es una sentadilla: las rodillas casi no se doblan, el movimiento es empujar la cadera hacia atrás.</strong>',
+  'Zancada lateral': 'De pie con los pies juntos. Da un paso amplio hacia un lado doblando esa rodilla y manteniendo la otra pierna estirada. Empuja con el talón para volver al centro.<strong>Clave: el pie de la pierna que trabaja queda plano en el suelo y la espalda recta.</strong>',
+  'Zancada lateral (side lunge)': 'De pie con los pies juntos. Da un paso amplio hacia un lado doblando esa rodilla y manteniendo la otra pierna estirada. Empuja con el talón para volver al centro.<strong>Clave: el pie de la pierna que trabaja queda plano en el suelo y la espalda recta.</strong>',
+  'Zancada lateral con mancuerna': 'Igual que la zancada lateral pero con una mancuerna en cada mano para añadir resistencia.<strong>Clave: mantén el pecho erguido durante todo el movimiento.</strong>',
+  'Máquina abductora': 'Sentada en la máquina con las piernas apoyadas en las almohadillas. Abre las piernas hacia los lados contra la resistencia. Vuelve al centro sin soltar bruscamente.<strong>Clave: pausa de 1 segundo en el punto de máxima apertura para mayor activación del glúteo medio.</strong>',
+  'Máquina abductora — pause en el tope': 'Sentada en la máquina abductora. Abre las piernas al máximo y mantén 2 segundos antes de cerrar. Cierra despacio.<strong>Esta pausa es el secreto para una mayor activación del glúteo medio.</strong>',
+  'Máquina abductora — pause': 'Sentada en la máquina abductora. Abre al máximo y mantén 2 segundos antes de cerrar. Cierra despacio.<strong>La pausa en el tope potencia mucho la activación del glúteo medio.</strong>',
+  'Sentadilla en banco (box squat)': 'Con un banco detrás. Haz una sentadilla normal hasta que el trasero toque suavemente el banco sin sentarte del todo. Vuelve arriba empujando con los talones.<strong>El banco te ayuda a marcar la profundidad y a cargar bien el glúteo.</strong>',
+  'Hip thrust con barra o mancuerna': 'Con la espalda apoyada en un banco a la altura de los omóplatos y una barra o mancuerna sobre la cadera. Pies en el suelo a la anchura de las caderas. Sube la cadera explosivamente y baja controlando.<strong>El ejercicio más efectivo para glúteo. En la parte alta el cuerpo queda horizontal y el glúteo completamente contraído.</strong>',
+  'Hip thrust con barra': 'Con la espalda apoyada en un banco y una barra sobre la cadera (usa una esponja o toalla para amortiguar). Pies en el suelo. Sube la cadera explosivamente y baja controlando.<strong>Clave: en la parte alta, el cuerpo queda horizontal. Empuja fuerte con los talones y aprieta el glúteo.</strong>',
+  'Abducción de pie con cable o banda': 'De pie sujetando algo para equilibrarte. Con la banda o cable en el tobillo, lleva la pierna hacia el lado lo más que puedas manteniendo el cuerpo erguido. Vuelve despacio.<strong>Clave: no inclinar el cuerpo hacia el lado contrario al subir la pierna.</strong>',
+  'Abducción de pie con cable': 'De pie con el cable en el tobillo. Lleva la pierna hacia el lado manteniendo el cuerpo erguido. Vuelve despacio sin usar impulso.<strong>Clave: movimiento limpio y controlado.</strong>',
+  'Sentadilla búlgara (pie en banco)': 'De espaldas a un banco, apoya el pie trasero en él y el delantero adelantado. Baja la rodilla delantera hasta casi tocar el suelo manteniendo el torso recto. Sube empujando con el talón del pie delantero.<strong>Uno de los mejores ejercicios para glúteo. Empieza sin peso hasta que cojas el patrón de movimiento.</strong>',
+  'Sentadilla búlgara con mancuernas': 'Igual que la búlgara pero con una mancuerna en cada mano.<strong>Clave: el peso recae en el pie delantero, el trasero solo sirve de equilibrio.</strong>',
+  'Puente glúteo unilateral en suelo': 'Igual que el puente de glúteo pero con una sola pierna apoyada. La otra queda estirada o con la rodilla doblada en el aire. Sube la cadera solo con una pierna.<strong>Corrige desequilibrios entre piernas y es más intenso que el bilateral.</strong>',
+  'Puente glúteo unilateral en banco': 'Igual que el puente unilateral pero con la espalda sobre un banco para mayor rango de movimiento.<strong>Clave: baja la cadera hasta el suelo entre repeticiones para aprovechar el rango completo.</strong>',
+  'Plancha': 'Apoyada en antebrazos y puntas de los pies. El cuerpo forma una línea recta de cabeza a talones. Aprieta el abdomen y el glúteo, no dejes caer las caderas.<strong>Respira con normalidad, no contengas el aire.</strong>',
+  'Plancha lateral': 'Apoyada en un antebrazo y el borde del pie. El cuerpo forma una línea recta lateral. Aguanta sin dejar caer la cadera.<strong>Trabaja el oblicuo y el glúteo medio.</strong>',
+  'Plancha con elevación de pierna': 'En posición de plancha, eleva una pierna unos 15 cm del suelo manteniendo la cadera estable. Alterna piernas.<strong>Añade trabajo de glúteo a la plancha tradicional.</strong>',
+  'Plancha con toque de hombro': 'Plancha con brazos estirados. Sin mover la cadera, lleva una mano al hombro contrario y vuelve. Alterna lados.<strong>Clave: no balancear las caderas, el core debe mantenerse completamente fijo.</strong>',
+  'Plancha lateral con elevación de cadera': 'Plancha lateral. Baja la cadera hasta casi tocar el suelo y súbela de nuevo. Movimiento controlado.<strong>Más intenso que la plancha estática, trabaja los oblicuos en todo el rango.</strong>',
+  'Press francés con mancuernas': 'Tumbada boca arriba con una mancuerna en cada mano, brazos estirados hacia arriba. Dobla los codos llevando las mancuernas hacia la frente (sin tocarla) y estira de nuevo.<strong>Solo se mueve el antebrazo. El codo no se abre hacia los lados.</strong>',
+  'Extensión tríceps polea alta': 'De pie frente a la polea con la cuerda o barra. Codos pegados al cuerpo, empuja hacia abajo estirando completamente el brazo. Vuelve despacio.<strong>Clave: los codos quietos, no los uses como palanca para hacer fuerza.</strong>',
+  'Fondos en banco (dips)': 'Apoyada de espaldas en un banco con las manos en el borde. Piernas estiradas o dobladas. Baja doblando los codos hasta ~90° y sube empujando.<strong>Más cerca del banco = más fácil. Más lejos = más difícil.</strong>',
+  'Fondos en banco': 'Apoyada de espaldas en un banco con las manos en el borde. Piernas estiradas o dobladas. Baja doblando los codos hasta ~90° y sube empujando.<strong>Más cerca del banco = más fácil. Más lejos = más difícil.</strong>',
+  'Fondos en banco lastrados': 'Igual que los fondos normales pero con un peso (disco o mancuerna) sobre los muslos para aumentar la resistencia.<strong>Añade el peso solo cuando los fondos sin carga te resulten fáciles.</strong>',
+  'Patada de tríceps con mancuerna': 'Con un pie y una mano apoyados en un banco. El brazo que trabaja pegado al cuerpo con el codo a 90°. Estira el brazo hacia atrás hasta que quede horizontal. Baja despacio.<strong>Clave: el codo quieto, solo se mueve el antebrazo.</strong>',
+  'Crunch en suelo': 'Tumbada boca arriba con rodillas dobladas. Manos detrás de la cabeza sin tirar del cuello. Sube el torso llevando las costillas hacia las caderas. Baja controlando.<strong>El movimiento es pequeño y controlado, no un balanceo con impulso.</strong>',
+  'Elevación de piernas tumbada': 'Tumbada boca arriba con las manos bajo los glúteos. Piernas juntas y estiradas. Súbelas hasta ~90° y bájalas despacio sin tocar el suelo.<strong>Clave: la zona lumbar debe permanecer pegada al suelo en todo momento.</strong>',
+  'Elevación de piernas en banco': 'Igual que la elevación tumbada pero sobre un banco, lo que permite bajar las piernas por debajo del nivel del banco para mayor rango de movimiento.<strong>Más intenso que en suelo. Trabaja más la parte baja del abdomen.</strong>',
+  'Bicicleta abdominal': 'Tumbada boca arriba, manos detrás de la cabeza. Lleva la rodilla derecha hacia el codo izquierdo mientras estiras la pierna izquierda, y alterna.<strong>Movimiento lento y controlado, no una pedalada rápida. Trabaja los oblicuos.</strong>',
+  'Crunch oblicuo': 'Tumbada boca arriba, rodillas dobladas. Lleva un codo hacia la rodilla contraria rotando el torso. Alterna lados.<strong>Trabaja los oblicuos para definir y tonificar el talle lateral.</strong>',
+  'Dead bug': 'Tumbada boca arriba, brazos estirados hacia el techo, rodillas a 90° en el aire. Baja el brazo derecho hacia atrás y la pierna izquierda hacia el suelo al mismo tiempo, sin tocar. Vuelve y alterna.<strong>La zona lumbar debe permanecer pegada al suelo siempre. Ejercicio clave para el core profundo.</strong>',
+  'Rueda abdominal': 'De rodillas con la rueda frente a ti. Rueda hacia delante extendiendo los brazos lo más que puedas sin que la cadera caiga. Vuelve al punto de inicio.<strong>Empieza con recorridos cortos. Uno de los ejercicios más completos de core que existen.</strong>',
+  'Rueda abdominal (ab wheel)': 'De rodillas con la rueda frente a ti. Rueda hacia delante extendiendo los brazos lo más que puedas sin que la cadera caiga. Vuelve al punto de inicio.<strong>Empieza con recorridos cortos. Uno de los ejercicios más completos de core que existen.</strong>',
+  'Calentamiento': 'Pedaleo suave o marcha tranquila para calentar músculos y articulaciones. La respiración debe ser completamente cómoda.',
+  'Ritmo constante (puedes hablar)': 'Intensidad zona 2: puedes mantener una conversación completa sin cortar frases. Es la intensidad donde el cuerpo usa principalmente grasa como combustible.',
+  'Ritmo constante': 'Intensidad zona 2: puedes mantener una conversación completa. Es donde el cuerpo quema más grasa como fuente de energía.',
+  'Ritmo muy tranquilo': 'Zona 1: muy ligero, sin apenas esfuerzo. Solo para mantener el movimiento y favorecer la recuperación activa.',
+  'Ritmo constante suave': 'Muy cómodo, sin esfuerzo notable. El objetivo es cerrar el plan con sensación de facilidad y celebrar la progresión de 8 semanas.',
+  'Vuelta a la calma': 'Reduce la intensidad progresivamente para que el corazón y los músculos vuelvan a la normalidad antes de parar.',
+  'Estiramiento de cadera (paloma)': 'Desde el suelo, una pierna doblada delante y la otra estirada atrás. Inclínate hacia delante sobre la pierna delantera. Aguanta 1 min por lado.<strong>Libera la cadera y el glúteo, zonas muy cargadas en el entrenamiento de fuerza.</strong>',
+  'Estiramiento de femorales': 'Tumbada boca arriba, estira una pierna hacia el techo sujetándola con las manos. Aguanta 1 min por lado.<strong>Nota el estiramiento en la parte trasera del muslo.</strong>',
+  'Movilidad / stretching': 'Dedica este tiempo a estirar las zonas más trabajadas: cadera, femorales, glúteos y tríceps. Mantén cada estiramiento al menos 30 segundos.',
+  'Paseo tranquilo': 'Camina a ritmo cómodo. Activa la circulación sin generar fatiga. Perfecto para la recuperación entre semanas de entrenamiento.',
+  'Estiramientos de piernas y cadera': 'Incluye cuádriceps, femorales, glúteos y cadera. Mantén cada posición 30–60 segundos sin rebotar.',
+  'Zona 1 solamente': 'La intensidad más baja posible: moverse sin apenas esfuerzo. Facilita la recuperación activa sin estresar el cuerpo.',
+  'Zona 2': 'Intensidad baja-moderada donde puedes hablar pero no cantar. La zona más eficiente para quemar grasa como combustible.',
+};
+
+function getDesc(nombre) {
+  if (DESC[nombre]) return DESC[nombre];
+  const base = nombre.replace(/—.*$/, '').replace(/\s*\(.*?\)\s*$/, '').trim();
+  if (DESC[base]) return DESC[base];
+  for (const key of Object.keys(DESC)) {
+    if (base.length > 6 && key.toLowerCase().startsWith(base.toLowerCase().substring(0, Math.min(base.length, 18)))) return DESC[key];
+  }
+  return null;
+}
+
+const plan = [
+  { sem:1, fase:'base', label:'Sem 1', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Fuerza A — Glúteo y abductores', sub:'50 min', secciones:[
+      { label:'Activación', items:[{n:'Puente de glúteo con banda',s:'3×15'},{n:'Abducción tumbada con banda',s:'3×15/lado'},{n:'Clamshell con banda',s:'3×15/lado'}]},
+      { label:'Bloque principal', items:[{n:'Sentadilla sumo con mancuerna',s:'3×12'},{n:'Peso muerto rumano mancuernas',s:'3×12'},{n:'Zancada lateral (side lunge)',s:'3×10/lado'},{n:'Máquina abductora',s:'3×15'}]},
+      { label:'Core', items:[{n:'Plancha',s:'3×20 seg'}]},
+    ], nota:'Primera semana: técnica limpia y pesos ligeros. Toca ⓘ en cada ejercicio para ver cómo se hace.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Fuerza B — Tríceps y abdominales', sub:'45 min', secciones:[
+      { label:'Tríceps', items:[{n:'Press francés con mancuernas',s:'3×12'},{n:'Extensión tríceps polea alta',s:'3×15'},{n:'Fondos en banco (dips)',s:'3×10'}]},
+      { label:'Abdominales', items:[{n:'Crunch en suelo',s:'3×15'},{n:'Elevación de piernas tumbada',s:'3×12'},{n:'Plancha',s:'3×25 seg'},{n:'Bicicleta abdominal',s:'3×20 reps'}]},
+    ], nota:'Pesos ligeros en tríceps. Toca ⓘ en cualquier ejercicio para ver la descripción.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike indoor suave', sub:'50 min', ejercicios:[{n:'Calentamiento',s:'10 min fácil'},{n:'Ritmo constante (puedes hablar)',s:'35 min'},{n:'Vuelta a la calma',s:'5 min'}], nota:'FC objetivo 60–70% máx. Clase de ritmo suave o modo libre.'},
+  ]},
+  { sem:2, fase:'base', label:'Sem 2', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Fuerza A — Glúteo y abductores', sub:'55 min', secciones:[
+      { label:'Activación', items:[{n:'Puente de glúteo con banda',s:'3×15'},{n:'Abducción tumbada con banda',s:'3×15/lado'},{n:'Patada de glúteo a cuadrupedia',s:'3×12/lado'}]},
+      { label:'Bloque principal', items:[{n:'Sentadilla sumo con mancuerna',s:'4×12 — sube peso'},{n:'Peso muerto rumano mancuernas',s:'4×12'},{n:'Zancada lateral con mancuerna',s:'3×10/lado'},{n:'Máquina abductora',s:'3×15'}]},
+      { label:'Core', items:[{n:'Plancha lateral',s:'3×20 seg/lado'}]},
+    ], nota:'Sube ligeramente el peso si la sem. 1 fue fácil.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Fuerza B — Tríceps y abdominales', sub:'50 min', secciones:[
+      { label:'Tríceps', items:[{n:'Press francés con mancuernas',s:'4×10'},{n:'Extensión tríceps polea alta',s:'3×15'},{n:'Fondos en banco',s:'3×12'},{n:'Patada de tríceps con mancuerna',s:'3×12/lado'}]},
+      { label:'Abdominales', items:[{n:'Crunch en suelo',s:'3×15'},{n:'Elevación de piernas tumbada',s:'3×15'},{n:'Plancha',s:'3×30 seg'},{n:'Bicicleta abdominal',s:'3×20 reps'},{n:'Crunch oblicuo',s:'3×12/lado'}]},
+    ], nota:'Introduces la patada de tríceps y el crunch oblicuo.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike indoor suave', sub:'60 min', ejercicios:[{n:'Calentamiento',s:'10 min fácil'},{n:'Ritmo constante',s:'45 min'},{n:'Vuelta a la calma',s:'5 min'}], nota:'+10 min respecto a la semana pasada. Misma intensidad.'},
+  ]},
+  { sem:3, fase:'base', label:'Sem 3', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Fuerza A — Glúteo y abductores', sub:'55 min', secciones:[
+      { label:'Activación', items:[{n:'Hip thrust con banda en suelo',s:'3×15'},{n:'Abducción tumbada con banda',s:'3×15/lado'},{n:'Clamshell con banda fuerte',s:'3×15/lado'}]},
+      { label:'Bloque principal', items:[{n:'Sentadilla sumo con mancuerna',s:'4×10 — peso medio'},{n:'Peso muerto rumano mancuernas',s:'4×10'},{n:'Sentadilla en banco (box squat)',s:'3×12'},{n:'Zancada lateral con mancuerna',s:'3×10/lado'},{n:'Máquina abductora',s:'4×15'}]},
+      { label:'Core', items:[{n:'Plancha con elevación de pierna',s:'3×25 seg'}]},
+    ], nota:'Pico de volumen del primer bloque. Sem. 4 bajas para recuperar.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Fuerza B — Tríceps y abdominales', sub:'50 min', secciones:[
+      { label:'Tríceps', items:[{n:'Press francés con mancuernas',s:'4×10'},{n:'Extensión tríceps polea alta',s:'4×12'},{n:'Fondos en banco',s:'3×12'},{n:'Patada de tríceps con mancuerna',s:'3×12/lado'}]},
+      { label:'Abdominales', items:[{n:'Crunch en suelo',s:'4×15'},{n:'Elevación de piernas en banco',s:'3×15'},{n:'Plancha',s:'3×35 seg'},{n:'Bicicleta abdominal',s:'3×25 reps'},{n:'Crunch oblicuo',s:'3×15/lado'},{n:'Dead bug',s:'3×10/lado'}]},
+    ], nota:'Introduces el dead bug, excelente para el core profundo.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike indoor suave', sub:'65 min', ejercicios:[{n:'Calentamiento',s:'10 min fácil'},{n:'Ritmo constante',s:'50 min'},{n:'Vuelta a la calma',s:'5 min'}], nota:'Máximo de cardio suave del primer bloque.'},
+  ]},
+  { sem:4, fase:'descarga', label:'Sem 4', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Activación A — Glúteo suave', sub:'35 min', secciones:[
+      { label:'Activación ligera', items:[{n:'Puente de glúteo en suelo',s:'2×15'},{n:'Abducción con banda tumbada',s:'2×15/lado'},{n:'Clamshell con banda',s:'2×15/lado'}]},
+      { label:'Movilidad', items:[{n:'Estiramiento de cadera (paloma)',s:'1 min/lado'},{n:'Estiramiento de femorales',s:'1 min/lado'}]},
+    ], nota:'Semana de recuperación. No añadas series ni peso extra. Menos es más.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Activación B — Tríceps y core suave', sub:'30 min', secciones:[
+      { label:'Tríceps ligero', items:[{n:'Extensión tríceps polea alta',s:'2×15 — peso ligero'},{n:'Fondos en banco',s:'2×8'}]},
+      { label:'Abdominales suaves', items:[{n:'Crunch en suelo',s:'2×12'},{n:'Plancha',s:'2×20 seg'}]},
+    ], nota:'Muy ligero. El objetivo es mantener el movimiento, no progresar.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike muy suave', sub:'35 min', ejercicios:[{n:'Ritmo muy tranquilo',s:'35 min'}], nota:'Sin intervalos. Recuperación activa.'},
+  ]},
+  { sem:5, fase:'progresion', label:'Sem 5', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Fuerza A — Glúteo y abductores', sub:'60 min', secciones:[
+      { label:'Activación', items:[{n:'Hip thrust con banda en suelo',s:'3×15'},{n:'Abducción tumbada con banda',s:'3×15/lado'},{n:'Patada de glúteo a cuadrupedia',s:'3×12/lado'}]},
+      { label:'Bloque principal', items:[{n:'Hip thrust con barra o mancuerna',s:'4×12 — ejercicio estrella'},{n:'Sentadilla sumo con mancuerna',s:'4×10 — sube peso vs sem. 3'},{n:'Peso muerto rumano mancuernas',s:'4×8 — más carga'},{n:'Máquina abductora',s:'4×15'},{n:'Zancada lateral con mancuerna',s:'3×10/lado'}]},
+      { label:'Core', items:[{n:'Plancha con toque de hombro',s:'3×30 seg'}]},
+    ], nota:'Introduces el hip thrust con carga. Es el mejor ejercicio para glúteo.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Fuerza B — Tríceps y abdominales', sub:'55 min', secciones:[
+      { label:'Tríceps', items:[{n:'Press francés con mancuernas',s:'4×10 — sube peso vs sem. 3'},{n:'Extensión tríceps polea alta',s:'4×12'},{n:'Fondos en banco',s:'4×12'},{n:'Patada de tríceps con mancuerna',s:'3×12/lado'}]},
+      { label:'Abdominales', items:[{n:'Crunch en suelo',s:'4×15'},{n:'Elevación de piernas en banco',s:'3×15'},{n:'Plancha',s:'3×35 seg'},{n:'Bicicleta abdominal',s:'3×25 reps'},{n:'Crunch oblicuo',s:'3×15/lado'},{n:'Dead bug',s:'3×10/lado'}]},
+    ], nota:'Reinicio con más carga. El mismo esfuerzo debería sentirse más manejable.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike con intervalos', sub:'50 min', ejercicios:[{n:'Calentamiento',s:'10 min'},{n:'Intervalos 2 min fuerte / 2 min suave',s:'×5'},{n:'Vuelta a la calma',s:'5 min'}], nota:'Cambias el cardio suave por intervalos. Mayor quema calórica post-entreno.'},
+  ]},
+  { sem:6, fase:'progresion', label:'Sem 6', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Fuerza A — Glúteo y abductores', sub:'60 min', secciones:[
+      { label:'Activación', items:[{n:'Hip thrust con banda en suelo',s:'3×15'},{n:'Abducción tumbada con banda fuerte',s:'3×15/lado'},{n:'Clamshell con banda fuerte',s:'3×15/lado'}]},
+      { label:'Bloque principal', items:[{n:'Hip thrust con barra',s:'4×10 — carga alta'},{n:'Sentadilla sumo con mancuerna',s:'4×8'},{n:'Peso muerto rumano mancuernas',s:'4×8'},{n:'Sentadilla búlgara (pie en banco)',s:'3×10/pierna'},{n:'Abducción de pie con cable o banda',s:'4×15/lado'},{n:'Máquina abductora',s:'4×15 — pause en el tope'}]},
+      { label:'Finisher glúteo', items:[{n:'Puente glúteo unilateral en suelo',s:'3×12/lado'}]},
+    ], nota:'Introduces la sentadilla búlgara. Empieza sin peso o con mancuerna muy ligera.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Fuerza B — Tríceps y abdominales', sub:'55 min', secciones:[
+      { label:'Tríceps', items:[{n:'Press francés con mancuernas',s:'4×8 — carga alta'},{n:'Extensión tríceps polea alta',s:'4×12'},{n:'Fondos en banco lastrados',s:'3×10'},{n:'Patada de tríceps con mancuerna',s:'4×12/lado'}]},
+      { label:'Abdominales', items:[{n:'Crunch en suelo',s:'4×20'},{n:'Elevación de piernas en banco',s:'4×15'},{n:'Plancha',s:'3×40 seg'},{n:'Bicicleta abdominal',s:'3×30 reps'},{n:'Crunch oblicuo',s:'4×15/lado'},{n:'Dead bug',s:'3×12/lado'},{n:'Rueda abdominal',s:'3×8 — si hay en el gym'}]},
+    ], nota:'Introduces la rueda abdominal. Uno de los ejercicios de core más completos.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike intervalos', sub:'55 min', ejercicios:[{n:'Calentamiento',s:'10 min'},{n:'Intervalos 3 min fuerte / 2 min suave',s:'×5'},{n:'Vuelta a la calma',s:'5 min'}], nota:'Bloques más largos. Mayor adaptación cardiovascular.'},
+  ]},
+  { sem:7, fase:'progresion', label:'Sem 7', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Fuerza A — Glúteo y abductores (pico)', sub:'65 min', secciones:[
+      { label:'Activación', items:[{n:'Hip thrust con banda en suelo',s:'3×15'},{n:'Abducción tumbada con banda fuerte',s:'3×15/lado'},{n:'Patada de glúteo a cuadrupedia',s:'3×15/lado'}]},
+      { label:'Bloque principal', items:[{n:'Hip thrust con barra',s:'5×8 — máximo progresivo'},{n:'Sentadilla sumo con mancuerna',s:'4×6 — carga alta'},{n:'Peso muerto rumano mancuernas',s:'4×6'},{n:'Sentadilla búlgara con mancuernas',s:'4×8/pierna'},{n:'Abducción de pie con cable',s:'4×15/lado'},{n:'Máquina abductora',s:'4×20 — pause en el tope'}]},
+      { label:'Finisher glúteo', items:[{n:'Puente glúteo unilateral en banco',s:'3×12/lado'}]},
+      { label:'Core', items:[{n:'Plancha',s:'3×45 seg'}]},
+    ], nota:'Semana pico. Anota los pesos para ver toda la progresión en sem. 8.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Fuerza B — Tríceps y abdominales (pico)', sub:'60 min', secciones:[
+      { label:'Tríceps', items:[{n:'Press francés con mancuernas',s:'5×6 — máximo progresivo'},{n:'Extensión tríceps polea alta',s:'4×10'},{n:'Fondos en banco lastrados',s:'4×10'},{n:'Patada de tríceps con mancuerna',s:'4×12/lado'}]},
+      { label:'Abdominales', items:[{n:'Crunch en suelo',s:'4×20'},{n:'Elevación de piernas en banco',s:'4×15'},{n:'Plancha',s:'3×50 seg'},{n:'Bicicleta abdominal',s:'4×30 reps'},{n:'Crunch oblicuo',s:'4×15/lado'},{n:'Dead bug',s:'3×12/lado'},{n:'Rueda abdominal',s:'3×10'}]},
+    ], nota:'Semana pico de tríceps y core. Anota todo para comparar con sem. 1.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike intervalos intensos', sub:'55 min', ejercicios:[{n:'Calentamiento',s:'10 min'},{n:'Intervalos 4 min fuerte / 2 min suave',s:'×5'},{n:'Vuelta a la calma',s:'5 min'}], nota:'Los bloques más largos del plan. Con 6 semanas de base es alcanzable.'},
+  ]},
+  { sem:8, fase:'eval', label:'Sem 8', dias:[
+    { tipo:'gym', dia:'Lunes', titulo:'Test A — Glúteo y abductores', sub:'50 min', secciones:[
+      { label:'Test con pesos de semana 3', items:[{n:'Hip thrust — carga de sem. 3',s:'3×12 — ¿más fácil ahora?'},{n:'Sentadilla sumo con mancuerna',s:'3×10'},{n:'Peso muerto rumano mancuernas',s:'3×10'},{n:'Máquina abductora',s:'3×15'}]},
+    ], nota:'Usa los pesos de la semana 3. Si se sienten más ligeros y controlados, eso es la progresión real.'},
+    { tipo:'gym2', dia:'Miércoles', titulo:'Test B — Tríceps y abdominales', sub:'45 min', secciones:[
+      { label:'Test con pesos de semana 3', items:[{n:'Press francés — carga de sem. 3',s:'3×10 — ¿más fácil ahora?'},{n:'Extensión tríceps polea alta',s:'3×12'},{n:'Fondos en banco',s:'3×10'}]},
+      { label:'Core test', items:[{n:'Plancha',s:'máximo — anota el tiempo'},{n:'Elevación de piernas en banco',s:'3×15'},{n:'Bicicleta abdominal',s:'3×25'}]},
+    ], nota:'Anota el tiempo de plancha y compáralo con la semana 1. La diferencia será notable.'},
+    { tipo:'bike', dia:'Sábado o domingo', titulo:'Bike suave — test cardio', sub:'50 min', ejercicios:[{n:'Ritmo constante suave',s:'45 min'}], nota:'¿Cómo se siente vs semana 1? El mismo esfuerzo debería sentirse mucho más ligero.'},
+  ]},
+];
+
+const ICONOS={bike:'🚴',gym:'🍑',gym2:'💪',rest:'🌿'};
+const FASE_CLS={base:'fase-base',descarga:'fase-descarga',progresion:'fase-progresion',eval:'fase-eval'};
+const FASE_LBL={base:'Fase 1 — Base',descarga:'Semana de descarga',progresion:'Fase 2 — Progresión',eval:'Evaluación final'};
+const SERIES_CLS={bike:'c-bike',gym:'c-gym',gym2:'c-gym2',rest:'c-rest'};
+const DONE_CLS={bike:'ck-bike',gym:'ck-gym',gym2:'ck-gym2',rest:'ck-rest'};
+
+let done=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');
+function saveDone(){localStorage.setItem(STORAGE_KEY,JSON.stringify(done));}
+
+function buildWeekBtns(){
+  const el=document.getElementById('week-scroll');
+  plan.forEach((s,i)=>{
+    const b=document.createElement('button');
+    b.className='week-btn'+(s.fase==='descarga'?' descarga':'')+(i===0?' active':'');
+    b.innerHTML=`${s.label}<span class="week-dot"></span>`;
+    b.onclick=()=>selectSem(i);
+    el.appendChild(b);
+  });
+  updateDots();
+}
+
+function updateDots(){
+  document.querySelectorAll('.week-btn').forEach((b,i)=>{
+    b.classList.toggle('done',plan[i].dias.every((_,di)=>done[`${i}-${di}`]));
+  });
+}
+
+function selectSem(idx){
+  document.querySelectorAll('.week-btn').forEach((b,i)=>b.classList.toggle('active',i===idx));
+  const pct=((idx+1)/8*100).toFixed(1);
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-pct').textContent=pct+'%';
+  document.getElementById('week-badge').textContent=`Semana ${idx+1} · 8`;
+  renderContent(idx);
+  document.querySelectorAll('.week-btn')[idx].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+}
+
+function toggleDesc(id,e){
+  e.stopPropagation();
+  const el=document.getElementById(id);
+  if(!el)return;
+  const btn=e.currentTarget;
+  const isOpen=el.style.maxHeight&&el.style.maxHeight!=='0px';
+  if(isOpen){
+    el.style.maxHeight='0';
+    btn.classList.remove('open');
+  } else {
+    el.style.maxHeight=el.scrollHeight+100+'px';
+    btn.classList.add('open');
+    setTimeout(()=>{
+      const db=el.closest('.day-body');
+      if(db&&db.style.maxHeight)db.style.maxHeight=parseInt(db.style.maxHeight)+300+'px';
+    },50);
+  }
+}
+
+let descCounter=0;
+function renderEjs(items,tipo){
+  return items.map(e=>{
+    const desc=getDesc(e.n);
+    const id='d'+(descCounter++);
+    const btn=desc?`<button class="ej-info-btn" onclick="toggleDesc('${id}',event)">i</button>`:'';
+    const block=desc?`<div class="ej-desc" id="${id}" style="max-height:0"><div class="ej-desc-inner">${desc}</div></div>`:'';
+    return `<div class="ejercicio"><div class="ej-row"><div class="ej-left">${btn}<span class="ej-name">${e.n}</span></div><span class="ej-series ${SERIES_CLS[tipo]}">${e.s}</span></div>${block}</div>`;
+  }).join('');
+}
+
+function renderContent(idx){
+  descCounter=0;
+  const s=plan[idx];
+  const el=document.getElementById('content');
+  const allDone=s.dias.every((_,di)=>done[`${idx}-${di}`]);
+  let html=`<span class="fase-tag ${FASE_CLS[s.fase]}">${FASE_LBL[s.fase]}</span>`;
+  s.dias.forEach((d,di)=>{
+    const isDone=!!done[`${idx}-${di}`];
+    let body='';
+    if(d.secciones){d.secciones.forEach(sec=>{body+=`<div class="section-label">${sec.label}</div>`;body+=renderEjs(sec.items,d.tipo);});}
+    else{body+=renderEjs(d.ejercicios,d.tipo);}
+    html+=`<div class="day-card${d.tipo==='gym2'?' tipo-gym2':''}" id="card-${di}">
+      <div class="day-header" onclick="toggleCard(${di})">
+        <div class="day-icon icon-${d.tipo}">${ICONOS[d.tipo]}</div>
+        <div class="day-info"><div class="day-title">${d.titulo}</div><div class="day-sub">${d.dia} · ${d.sub}</div></div>
+        <svg class="day-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="day-body" id="body-${di}">
+        <div class="day-body-inner">
+          ${body}
+          ${d.nota?`<div class="nota">${d.nota}</div>`:''}
+          <div class="done-wrap">
+            <span class="done-label">${isDone?'✓ completado':'marcar como hecho'}</span>
+            <button class="done-btn ${isDone?DONE_CLS[d.tipo]:''}" onclick="toggleDone(${idx},${di},event)">${isDone?'✓ Hecho':'Marcar'}</button>
+          </div>
+        </div>
+      </div>
+    </div>`;
+  });
+  if(allDone)html+=`<div class="week-complete show"><div class="complete-icon">🌸</div><div class="complete-title">¡Semana completada!</div><div class="complete-sub">Genial. Descansa bien y pasa a la semana ${idx+2<=8?idx+2:'siguiente'} cuando estés lista.</div></div>`;
+  el.innerHTML=html;
+  el.scrollTop=0;
+}
+
+function toggleCard(di){
+  const card=document.getElementById(`card-${di}`);
+  const body=document.getElementById(`body-${di}`);
+  const exp=card.classList.toggle('expanded');
+  body.style.maxHeight=exp?body.scrollHeight+500+'px':'0';
+}
+
+function toggleDone(semIdx,di,e){
+  e.stopPropagation();
+  const key=`${semIdx}-${di}`;
+  done[key]=!done[key];
+  saveDone();updateDots();renderContent(semIdx);
+  const card=document.getElementById(`card-${di}`);
+  const body=document.getElementById(`body-${di}`);
+  card.classList.add('expanded');
+  body.style.maxHeight=body.scrollHeight+500+'px';
+}
+
+buildWeekBtns();
+selectSem(0);
+</script>
+</body>
+</html>
